@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body{
+  background: var(--white);
+}
+a{
+  display: block;
+}
+
+/* set root color */
+@theme {
+  --black: #000;
+  --white: #fff;
+  --bg-primary: var(--white);
+  --bg-secondary: #504242;
+  --text-primary: var(--black);
+  --text-secondary: #fafafa;
+  --text-third: #7d8184;
+  /* secondary color */
+  --secondary-1: #fefaf1;
+  --secondary-2: #f5f5f5;
+  /* BUTTON */
+  --button-primary: #db4444;
+  --button-secondary: #e07575;
+  --button-third: #00ff66;
+  --button-fourth: #a0bce0;
+  --input-bg: #F5F5F5;
+  --off-white: #fcfcfc;
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  /* custom devices */
+  --breakpoint-xs : 280px;
+  --breakpoint-normal : 300px
+}
+
+.container {
+  @apply max-w-[1320px] mx-auto;
+}
+
+
+.para {
+  @apply md:text-base font-poppins font-normal 
+}
+
+.slick-arrow .slick-next{
+  display: none;
+}
+
+
+/* catagory dropdown*/
+.catagory ul li a {
+  @apply text-base font-poppins text-(--text-primary) pb-2 font-normal hover:text-lg transition-all duration-300 
+}
+
+ .catagory .drop-down {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+ .catagory .drop-down.show {
+  grid-template-rows: 1fr;
+}
+
+
+
+.catagory .drop-down.close{
+grid-template-rows: 0fr;
+}
+
+.catagory .drop-down .drop-down-list {
+  overflow: hidden;
+}
+
